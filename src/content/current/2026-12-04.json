@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-04",
+  "draft": false,
+  "deck": "A new federal permitting law reshapes Western development as farm relief rates are set and major energy and manufacturing investments advance. Mining, housing, business incentives, and cross-border cattle trade round out the week.",
+  "signals": [
+    {
+      "id": "baaja-permitting-law",
+      "topic": "policy",
+      "geography": "American West & Plains",
+      "headline": "BAAJA becomes law, rewriting rules for Western development",
+      "body": "President Trump signed the Bipartisan American Affordability and Jobs Act into law Thursday, following a 249–176 House vote on December 1. The legislation represents one of the most consequential changes to federal permitting in decades, shortening environmental reviews and expanding federal authority over interstate electricity transmission. For the West, where federal land ownership shapes mining, energy and infrastructure development, the implications are considerable. Faster approvals could reduce financing costs and bring projects into operation sooner. But the law also narrows opportunities to challenge projects in court and changes federal obligations involving environmental review and historic preservation. Tribal governments have warned that the changes weaken consultation and protections for culturally significant land. The economic gains will depend on implementation; faster construction is not yet realized savings.",
+      "source": {
+        "label": "White House",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+        "date": "2026-12-03"
+      },
+      "additionalSources": [
+        {
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "harvest-fuel-relief-rates",
+      "topic": "land",
+      "geography": "Great Plains",
+      "headline": "USDA sets farm relief at $11.70 per corn acre",
+      "body": "USDA announced payment rates Monday for its $8 billion Harvest Fuel Relief Program, bringing the government's October commitment closer to farmers' bank accounts. Corn producers will receive $11.70 per eligible planted acre, compared with $7.47 for soybeans, $5.31 for wheat and $5.71 for sorghum. A producer with 1,000 qualifying acres of corn could therefore receive $11,700, subject to the program's eligibility and ownership-share rules. Payments are intended to offset unusually high diesel costs during the 2026 growing and harvest seasons. The differences between crops reflect USDA estimates of fuel-related production costs, not differences in farm profitability. Applications open in January 2027. For Plains farmers already squeezed by expensive inputs and relatively weak crop prices, the payments offer relief but will not reverse the deterioration in margins.",
+      "source": {
+        "label": "USDA Farm Service Agency",
+        "url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program",
+        "date": "2026-11-30"
+      },
+      "additionalSources": [
+        {
+          "label": "Federal Register",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-01/xhtml/FR-2026-12-01.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "williams-argo-texas-power",
+      "topic": "energy",
+      "geography": "Texas",
+      "headline": "Williams signs 2.5-gigawatt Texas data-center power deal",
+      "body": "Tulsa-based Williams signed definitive agreements Wednesday to develop 2.5 gigawatts of natural-gas-fired electricity generation in Texas for an unnamed hyperscale computing customer. The project, called Argo, is backed by a 20-year agreement and includes new pipelines to supply its generating facilities. Initial electricity production is expected in late 2028, with additional capacity coming online through 2030. The arrangement reflects a changing model for data-center investment: large computing operators are increasingly securing dedicated electricity rather than relying entirely on existing utility networks. That creates demand for natural gas production, pipelines and generating equipment while potentially limiting the burden on other electricity customers. Williams says the project will not strain local water supplies or the grid, although the details supporting those assurances will matter as development proceeds.",
+      "source": {
+        "label": "Williams",
+        "url": "https://investor.williams.com/news-releases/news-release-details/williams-expands-power-platform-25-gigawatt-project",
+        "date": "2026-12-02"
+      },
+      "additionalSources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/williams-signs-deal-25-gw-texas-power-project-2026-12-02/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "amazon-washington-satellite-manufacturing",
+      "topic": "growth",
+      "geography": "Washington",
+      "headline": "Amazon commits nearly $2 billion to Washington satellite manufacturing",
+      "body": "Amazon announced Wednesday that it will invest nearly $2 billion in satellite manufacturing and research facilities in Washington's Puget Sound region. The expansion includes a 700,000-square-foot factory at the Port of Seattle and a new research campus in Bellevue, together covering approximately 1.4 million square feet. The company says the facilities will support more than 1,400 roles, although many involve existing employees rather than newly created positions. The manufacturing investment is expected to more than triple production capacity for Amazon Leo, the company's satellite internet network. Washington's aerospace industry has long depended on commercial aircraft production, particularly Boeing. The expansion broadens that manufacturing base into satellites and communications equipment, creating potential demand for regional suppliers, engineers and technicians. The capital commitment is substantial, but future production will depend on Amazon's ability to compete in satellite broadband.",
+      "source": {
+        "label": "Amazon",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-satellite-factory-seattle-bellevue",
+        "date": "2026-12-02"
+      },
+      "additionalSources": [
+        {
+          "label": "GeekWire",
+          "url": "https://www.geekwire.com/2026/amazon-plans-nearly-2b-expansion-of-its-leo-satellite-business-with-new-hq-and-factory-in-seattle-region/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "pebble-mine-epa-ruling",
+      "topic": "land",
+      "geography": "Alaska",
+      "headline": "Federal judge upholds protections blocking Alaska's Pebble Mine",
+      "body": "A federal judge in Alaska largely upheld the Environmental Protection Agency's prohibition on the proposed Pebble copper and gold mine Tuesday, preserving a major obstacle to developing one of North America's largest undeveloped mineral deposits. Judge Sharon Gleason sustained three of the EPA's four findings that the proposed mine would cause unacceptable harm to Bristol Bay's fisheries, including the permanent loss of 8.5 miles of salmon-bearing streams. The court rejected part of the agency's reasoning concerning wetlands, leaving a narrower legal question unresolved. The decision protects an important source of commercial fishing income and employment while constraining a potentially valuable mining project. Developers may appeal or submit a different proposal. For now, the ruling leaves the 2020 mine plan blocked and reinforces the economic importance of Bristol Bay's salmon resources.",
+      "source": {
+        "label": "U.S. District Court for Alaska",
+        "url": "https://law.justia.com/cases/federal/district-courts/alaska/akdce/3:2024cv00059/73157/275/",
+        "date": "2026-12-01"
+      },
+      "additionalSources": [
+        {
+          "label": "Alaska Public Media",
+          "url": "https://www.knba.org/news/2026-12-02/federal-judge-upholds-epas-extraordinary-ban-of-pebble-mine-in-alaska",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "corpus-christi-lng-exports",
+      "topic": "energy",
+      "geography": "Texas",
+      "headline": "Washington approves more natural gas exports from Texas",
+      "body": "The Energy Department authorized additional liquefied natural gas exports from Cheniere Energy's Corpus Christi facility Tuesday, increasing its permitted export volume by approximately 15.5%. The approval covers up to 690 million additional cubic feet of natural gas per day and permits shipments to countries with and without U.S. free-trade agreements. Most of the affected liquefaction units are already operating, meaning the authorization could support additional exports without waiting for an entirely new terminal to be constructed. The decision expands opportunities for Texas gas producers and Gulf Coast exporters at a time when global gas markets remain sensitive to geopolitical disruptions. Additional overseas sales can support domestic production and export revenue, although they also increase the connection between American natural gas prices and international demand. Actual shipments will depend on plant operations and commercial conditions.",
+      "source": {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/business/energy/us-department-energy-approves-additional-lng-exports-cheniere-texas-plant-2026-12-01/",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "id": "utah-fy28-budget",
+      "topic": "finance",
+      "geography": "Utah",
+      "headline": "Utah governor proposes $33.3 billion budget with major housing investments",
+      "body": "Governor Spencer Cox unveiled a proposed $33.3 billion state budget Wednesday, placing housing affordability and infrastructure investment near the center of Utah's fiscal priorities. The proposal includes $200 million for infrastructure supporting new housing, such as water and transmission systems, alongside $150 million in proposed tax relief. Another $564 million in bonding authority would support improvements to FrontRunner commuter rail service, including additional track capacity and more frequent trains. Cox also proposed investments in nuclear energy development, wildfire preparedness and Great Salt Lake restoration. The housing measures are particularly relevant in a state where rapid population growth has placed pressure on land, infrastructure and home prices. Funding infrastructure could make additional construction feasible, but the proposals still require legislative approval and would not immediately lower housing costs.",
+      "source": {
+        "label": "Utah Governor's Office",
+        "url": "https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "id": "california-competes-tax-credits",
+      "topic": "growth",
+      "geography": "California",
+      "headline": "California offers tax credits for 8,500 promised jobs",
+      "body": "California announced a new round of business tax-credit awards Thursday, securing commitments from ten companies to invest more than $1.4 billion and create over 8,500 full-time jobs during the next five years. The projects include solar manufacturing, satellite and aerospace production, and food processing across communities including Oakland, Fremont, Torrance and Mojave. Swift Solar alone plans to invest more than $528 million in expanding research and manufacturing in Oakland. The awards are part of California Competes, a program designed to attract investment and retain businesses facing competing offers from other states. The employment and investment figures are company commitments rather than completed projects, and the value of the tax incentives must be weighed against the economic activity they generate. California's challenge is converting those commitments into durable production and well-paying jobs.",
+      "source": {
+        "label": "California Governor's Office",
+        "url": "https://www.gov.ca.gov/2026/12/03/governor-newsom-announces-tax-credits-supporting-more-than-1-4-billion-in-private-investment-and-more-than-8500-new-jobs/",
+        "date": "2026-12-03"
+      }
+    },
+    {
+      "id": "hershey-built-brands-acquisition",
+      "topic": "growth",
+      "geography": "Utah",
+      "headline": "Hershey agrees to buy Utah's BUILT Brands for $2.8 billion",
+      "body": "Hershey announced Thursday that it has agreed to acquire American Fork-based BUILT Brands, the protein-bar manufacturer founded in Utah in 2018, for $2.8 billion in cash, with up to $400 million in additional performance-related payments. BUILT is expected to generate approximately $500 million in sales this year, up 17% from 2025. The acquisition represents a substantial outcome for a relatively young Utah food business and reflects a broader shift in consumer spending toward protein-rich and functional snacks. Hershey gains access to a faster-growing category while BUILT gains the distribution capabilities of a major food company. The transaction is expected to close in early 2027, subject to customary conditions. It changes ownership rather than immediately creating new manufacturing capacity, and future implications for Utah jobs remain uncertain.",
+      "source": {
+        "label": "Hershey",
+        "url": "https://www.thehersheycompany.com/en_us/home/newsroom/press-release/2026-12-03-The-Hershey-Company-Announces-Intent-to-Acquire-BUILT-Brands.html",
+        "date": "2026-12-03"
+      },
+      "additionalSources": [
+        {
+          "label": "Associated Press",
+          "url": "https://apnews.com/article/7d89f35c523887c35029692d318804b1",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "nogales-cattle-imports",
+      "topic": "land",
+      "geography": "Arizona",
+      "headline": "Arizona reopens major cattle crossing with Mexico",
+      "body": "The Nogales port of entry reopened to cattle imports from Mexico on November 30, restoring another route for livestock trade following restrictions imposed over concerns about New World screwworm. The reopening follows earlier resumptions at Douglas, Arizona, and two New Mexico crossings. Mexican cattle are an important source of animals for American ranchers and feedlots, particularly in the Southwest, where limited domestic cattle supplies have driven prices higher. Greater import capacity could help replenish feeder-cattle supplies and support livestock businesses on both sides of the border. But the reopening comes amid continuing disease concerns: Arizona reported new screwworm cases in November, and USDA says inspections and other safeguards remain essential. The economic benefit will depend on how many animals actually cross and whether the disease remains contained.",
+      "source": {
+        "label": "Arizona's Family",
+        "url": "https://www.azfamily.com/2026/12/01/nogales-port-entry-reopens-mexican-cattle-amid-screwworm-cases-arizona/",
+        "date": "2026-11-30"
+      },
+      "additionalSources": [
+        {
+          "label": "USDA Animal and Plant Health Inspection Service",
+          "url": "https://www.aphis.usda.gov/live-animal-import/cattle-bison-germplasm/mexico",
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  ]
+}
