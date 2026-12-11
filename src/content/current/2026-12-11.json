@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-11",
+  "draft": false,
+  "deck": "A bipartisan farm bill agreement and another Federal Reserve rate increase shape the outlook for the West and Plains. Water conservation, copper investment, housing, electricity demand, and falling fuel prices round out the week.",
+  "signals": [
+    {
+      "id": "bipartisan-farm-bill-agreement",
+      "topic": "land",
+      "geography": "Great Plains",
+      "headline": "Congress reaches bipartisan farm bill agreement",
+      "body": "Congressional agriculture leaders reached a bipartisan agreement Sunday on the first comprehensive farm bill since 2018, releasing negotiated legislative text that day. Among its most consequential provisions for the Plains is authorization for year-round nationwide sales of E15 gasoline, expanding the potential domestic market for corn growers and ethanol producers. The agreement strengthens long-term funding for agricultural conservation and delays by two years the transfer of certain federal food assistance costs to states. Notably absent is a provision overriding California's livestock housing requirements. After years of temporary extensions, the agreement brings farmers and ranchers closer to a five-year policy framework. Both chambers must still approve the legislation before it reaches the president.",
+      "source": {
+        "label": "Reuters",
+        "date": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "label": "Farm Progress",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "fed-december-rate-increase",
+      "topic": "finance",
+      "geography": "American West & Plains",
+      "headline": "Federal Reserve raises rates and signals further tightening",
+      "body": "The Federal Reserve unanimously raised its benchmark interest rate Wednesday by a quarter percentage point to 4.00–4.25%. More consequential than the widely anticipated increase was the outlook for next year. The median policymaker projects a federal funds rate of 4.6% at the end of 2027, implying another half percentage point of tightening. Eight of 18 officials anticipate at least three additional quarter-point increases. The projections come despite expectations that economic growth will moderate from 2.9% this year to 2.5% next year. For Western homebuilders, commercial developers and Plains farmers financing operating expenses, the prospect of persistently expensive credit complicates investment decisions and puts further pressure on interest-sensitive industries.",
+      "source": {
+        "label": "Federal Reserve",
+        "date": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "label": "Federal Reserve press conference",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "metropolitan-colorado-river-conservation",
+      "topic": "water",
+      "geography": "Southwest",
+      "headline": "Southern California commits 818,000 acre-feet to Colorado River conservation",
+      "body": "Southern California's Metropolitan Water District announced Wednesday that it would leave 818,000 acre-feet of water in the Colorado River over the next two years, covering approximately 93% of California's required reductions under the federal management framework. The volume is roughly equivalent to the district's annual supply from the river. Metropolitan intends to compensate by drawing more heavily on Northern California supplies. The commitment advances a framework requiring Arizona, California and Nevada to collectively reduce annual consumption by 1.25 million acre-feet. Meanwhile, federal lawyers moved Wednesday to dismiss portions of Arizona and Nevada's legal challenge to the operating rules. Southern California's commitment provides greater near-term certainty, but the distribution of water shortages across the basin remains contested.",
+      "source": {
+        "label": "Inside Climate News",
+        "date": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "label": "Western Water",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "kennecott-copper-expansion",
+      "topic": "land",
+      "geography": "Utah",
+      "headline": "Rio Tinto commits $2.9 billion to Utah copper expansion",
+      "body": "Rio Tinto announced Wednesday that it will invest $2.9 billion over nine years to extend operations at Kennecott's Bingham Canyon Mine through at least 2041, nine years beyond its previously approved open-pit expansion. The company expects the project to yield an additional one million metric tons of copper, alongside substantial gold and silver production. Kennecott already accounts for approximately 12% of American mined copper and 17% of domestic refined copper production, according to Rio Tinto. The investment preserves an industrial operation that includes mining, smelting and refining within Utah. As investment in electricity infrastructure, manufacturing and computing facilities drives copper demand, the expansion strengthens domestic supply while sustaining employment and business for Utah contractors and equipment suppliers.",
+      "source": {
+        "label": "Rio Tinto",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "western-home-sales-decline",
+      "topic": "housing",
+      "geography": "American West",
+      "headline": "Western home sales plunge 21% from a year earlier",
+      "body": "Existing-home sales across the West fell 7.8% in November to an annualized pace of 590,000 transactions, according to figures released Wednesday by the National Association of Realtors. Sales were 21.3% below their level a year earlier, the largest annual decline among the country's four major regions. The Western median sale price declined 1.2% to $607,600. Nationally, sales fell to an annualized 3.49 million, down 14.7% from November 2025. Elevated borrowing costs continue to weigh particularly heavily on expensive Western housing markets. The consequences extend beyond real estate, affecting mortgage lenders, home improvement retailers and workers' ability to relocate. Modestly lower sale prices have done little to offset the region's affordability challenges.",
+      "source": {
+        "label": "National Association of Realtors",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "ercot-large-load-audit",
+      "topic": "energy",
+      "geography": "Texas",
+      "headline": "Texas grid audit disqualifies 18 large electricity users",
+      "body": "Texas's electricity grid operator filed the results of its large-load eligibility audit Thursday, disqualifying 18 projects representing approximately 11 gigawatts of requested capacity. Another 234 projects in the initial review qualified to advance through the interconnection process. A separate data-center review examined proposals seeking 177.4 gigawatts of grid capacity, nearly twice ERCOT's historical peak electricity demand of 91.1 gigawatts. The figures represent developers' requests rather than committed electricity consumption, and even projects that passed the audit have not secured final grid connections. The distinction carries considerable financial consequences. Building power plants and transmission infrastructure for computing facilities that never materialize risks leaving Texas households and businesses paying for underutilized infrastructure.",
+      "source": {
+        "label": "ERCOT, Data Center State and Community Impact Report",
+        "date": "2026-12-10"
+      }
+    },
+    {
+      "id": "copper-world-groundbreaking",
+      "topic": "land",
+      "geography": "Arizona",
+      "headline": "Construction begins on Arizona's $2 billion copper mine",
+      "body": "Hudbay Minerals and Mitsubishi broke ground Tuesday on the Copper World project in Pima County, south of Tucson, following October's final investment approval. The development represents more than $2 billion in capital investment, with initial production targeted for the second half of 2029. Hudbay expects the mine to produce approximately 102,000 metric tons of copper annually during its first decade of operation, supporting more than 1,000 construction jobs and 500 permanent positions. Together with this week's Kennecott announcement in Utah, Copper World represents a substantial expansion of the domestic copper industry's productive capacity. Water remains an important consideration in southern Arizona. Hudbay has voluntarily committed to replenishing more than 105% of the groundwater the project consumes.",
+      "source": {
+        "label": "Hudbay Minerals",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "texas-nuclear-development-awards",
+      "topic": "energy",
+      "geography": "Texas",
+      "headline": "Texas awards up to $345 million for nuclear development",
+      "body": "Governor Greg Abbott announced Wednesday the first awards from the Texas Advanced Nuclear Development Fund, selecting 14 projects for up to $345 million in state assistance. Three reactor construction projects could receive a combined $276 million, including up to $116 million for Dow Chemical. Another 11 projects involving technology development, workforce training and supply chains qualify for up to $69 million. Among the recipients is Terrestrial Energy, which could receive nearly $7.9 million toward a test reactor at Texas A&M University's RELLIS campus. The awards move Texas's nuclear ambitions beyond last year's legislative authorization. Nuclear generation could diversify the state's electricity supply as industrial demand grows, though substantial financing, licensing and construction hurdles remain.",
+      "source": {
+        "label": "KBTX",
+        "date": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "label": "The Texian Partisan",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "corn-export-forecast-cut",
+      "topic": "land",
+      "geography": "Great Plains",
+      "headline": "USDA cuts corn export forecast by 100 million bushels",
+      "body": "The Department of Agriculture lowered its forecast for American corn exports by 100 million bushels Thursday, increasing projected inventories at the end of the marketing year by the same amount. The December World Agricultural Supply and Demand Estimates report left much of the remaining domestic crop outlook unchanged. Weaker anticipated overseas demand leaves more grain competing for domestic buyers, including livestock operations and ethanol producers. For farmers across Nebraska, Kansas and the Dakotas, the additional supply presents another obstacle to improving crop prices and operating margins. Livestock producers and grain processors could benefit from cheaper feedstocks. The revision also underscores the importance of expanding domestic ethanol demand through the E15 provisions included in this week's farm bill agreement.",
+      "source": {
+        "label": "USDA, World Agricultural Supply and Demand Estimates",
+        "date": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "label": "DTN",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "western-november-inflation",
+      "topic": "finance",
+      "geography": "American West",
+      "headline": "Western gasoline prices fall nearly 10% in November",
+      "body": "Consumer prices across the 13 Western states declined 0.5% in November, the Bureau of Labor Statistics reported Thursday, largely reflecting a sharp reversal in energy costs. Gasoline prices fell 9.9% during the month, while electricity prices declined 2.4% and residential natural gas prices fell 2.3%. Overall inflation nevertheless remained at 3.3% annually, with gasoline still costing 19.5% more than a year earlier. Grocery prices were up 4.2% annually. Excluding food and energy, Western inflation stood at 2.5%. Lower fuel costs offer welcome relief to households and transportation-dependent businesses across the West, but November's declines have recovered only part of the purchasing power lost to earlier price increases. Monthly regional figures are not seasonally adjusted.",
+      "source": {
+        "label": "Bureau of Labor Statistics",
+        "date": "2026-12-10"
+      }
+    }
+  ]
+}
