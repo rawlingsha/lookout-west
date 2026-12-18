@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-18",
+  "draft": false,
+  "deck": "Major semiconductor investments in Texas lead this week’s developments across the West and Great Plains. Farm legislation, falling housing permits, public lands funding, trade, and energy infrastructure round out the week.",
+  "signals": [
+    {
+      "id": "texas-semiconductor-expansions",
+      "topic": "growth",
+      "geography": "Texas",
+      "headline": "Samsung and TSMC unveil massive Texas semiconductor expansions",
+      "body": "Samsung announced Wednesday that it would increase its planned semiconductor investment in Texas to as much as $133 billion, including approximately $75 billion for three additional fabrication plants in Taylor. On Thursday, Taiwan Semiconductor Manufacturing Company confirmed a separate $22.6 billion investment in Brazos County, where it plans to manufacture advanced two-nanometer chips and directly employ more than 2,000 people. Together, the announcements establish Texas as an increasingly important counterpart to Arizona in American semiconductor manufacturing. The investments will generate demand for specialized construction, electricity, water and skilled labor while attracting suppliers that historically concentrated near Asian manufacturing centers. Samsung's figure includes previously announced investments; neither company's multiyear spending plans should be confused with capital expenditure already underway.",
+      "source": {
+        "label": "Samsung Electronics",
+        "date": "2026-12-16"
+      },
+      "additionalSources": [
+        {
+          "label": "TSMC, SEC filing",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "senate-farm-bill-advances",
+      "topic": "land",
+      "geography": "Great Plains",
+      "headline": "Senate clears final procedural hurdle for five-year farm bill",
+      "body": "The Senate voted 92–7 Thursday to advance the five-year farm bill toward final passage, following overwhelming approval in the House. The breakthrough brings Congress closer to completing the first comprehensive agricultural reauthorization since 2018. The legislation would permit nationwide, year-round sales of E15 gasoline, expanding the potential domestic market for corn growers and ethanol producers. Less prominently, it introduces mandatory reporting on fertilizer production and pricing, potentially improving transparency in a concentrated agricultural input market. It also postpones certain food assistance costs that states would otherwise begin assuming in fiscal 2028. For agricultural economies confronting uncertain export markets and elevated production costs, the legislation would introduce a degree of policy stability. Final Senate passage remained outstanding at Friday morning's cutoff.",
+      "source": {
+        "label": "U.S. Senate",
+        "date": "2026-12-17"
+      },
+      "additionalSources": [
+        {
+          "label": "University of Illinois, farmdoc",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "western-housing-permits-decline",
+      "topic": "housing",
+      "geography": "American West",
+      "headline": "Western housing permits collapse 26% from a year earlier",
+      "body": "New residential building permits across the West declined 9.5% in November to a seasonally adjusted annual rate of 249,000 units, according to Census Bureau figures released Thursday. Permit issuance was 25.9% below its year-earlier level, the steepest decline among the country's four census regions. Single-family authorizations were down 26.7%. Nationally, residential permits fell 15.8% from November 2025. The figures provide a forward-looking measure of construction activity and complement last week's sharp deterioration in Western existing-home sales. With financing costs elevated and affordability stretched, developers are authorizing fewer homes. That may ease near-term pressure on construction labor and materials, but it also threatens to prolong housing shortages in markets with persistent population growth.",
+      "source": {
+        "label": "U.S. Census Bureau and HUD, New Residential Construction",
+        "date": "2026-12-17"
+      }
+    },
+    {
+      "id": "public-lands-restoration-funding",
+      "topic": "land",
+      "geography": "American West",
+      "headline": "Congress approves $3.6 billion for public lands restoration",
+      "body": "Congress completed passage of the America the Beautiful Act Thursday, renewing dedicated financing for maintenance across national parks, forests and other federal lands. The bipartisan legislation provides up to $1.8 billion annually for fiscal years 2027 and 2028, with additional funding authorized through 2036 subject to future appropriations. Deferred maintenance at national parks alone has reached approximately $24 billion. For Western communities whose economies depend on public lands, deteriorating roads, trails, water systems and visitor facilities represent more than an inconvenience: they constrain access to important economic assets. The renewed funding provides construction work in the near term while protecting the infrastructure supporting recreation, hospitality and tourism. The legislation still awaited presidential approval at the reporting cutoff.",
+      "source": {
+        "label": "House Natural Resources Committee",
+        "date": "2026-12-16"
+      },
+      "additionalSources": [
+        {
+          "label": "U.S. Senate",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Associated Press",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "los-angeles-port-cargo-surge",
+      "topic": "growth",
+      "geography": "California",
+      "headline": "Los Angeles port cargo volumes surge 25% in November",
+      "body": "The Port of Los Angeles processed 974,089 twenty-foot-equivalent container units in November, up 25% from a year earlier, port officials announced Thursday. Loaded imports increased 22%, while loaded exports rose 5%. Total cargo volumes surpassed 10 million containers before December for the first time in the port's history. Resilient consumer demand and industrial equipment imports have supported shipping activity, but prospective tariff increases are also encouraging businesses to bring shipments forward. The distinction matters for Southern California's extensive logistics industry and the rail networks connecting Pacific ports to inland markets. Warehouses, freight operators and dockworkers are benefiting from unusually strong volumes, though some of today's activity may come at the expense of shipments in early 2027.",
+      "source": {
+        "label": "Port of Los Angeles",
+        "date": "2026-12-17"
+      },
+      "additionalSources": [
+        {
+          "label": "gCaptain",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "project-jupiter-pipeline-approval",
+      "topic": "energy",
+      "geography": "New Mexico",
+      "headline": "Federal regulators approve gas pipeline for New Mexico's Project Jupiter",
+      "body": "The Federal Energy Regulatory Commission authorized construction of the Green Chile natural gas pipeline Thursday, removing a significant infrastructure hurdle for Project Jupiter, the proposed $165 billion artificial intelligence computing development in Doña Ana County. The nearly 18-mile pipeline is designed to deliver up to 400,000 dekatherms of natural gas daily to supply the campus's electricity generation. Its contracted capacity represents a substantial prospective source of additional gas demand for producers in the surrounding region. Federal regulators rejected New Mexico's attorney general's request for broader greenhouse gas analysis, leaving environmental concerns unresolved. The decision illustrates how the geography of American computing investment is increasingly tied to access to abundant natural gas and dedicated electricity generation rather than existing utility infrastructure alone.",
+      "source": {
+        "label": "Federal Energy Regulatory Commission",
+        "date": "2026-12-17"
+      },
+      "additionalSources": [
+        {
+          "label": "Reuters",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "north-plains-connector-land-approval",
+      "topic": "energy",
+      "geography": "Montana & North Dakota",
+      "headline": "Montana–North Dakota transmission project secures federal land approval",
+      "body": "The Bureau of Land Management approved the federal land segment of the North Plains Connector on Friday, December 11, advancing a proposed $3.2 billion transmission project linking Montana and North Dakota. The approximately 420-mile high-voltage line would provide three gigawatts of bidirectional electricity transfer capacity between the Eastern and Western power grids, which currently have limited connections with one another. Greater integration would allow utilities to draw electricity from a wider geographic area during periods of extreme weather or generation shortages. It would also expand potential markets for Northern Plains electricity producers. The decision authorizes 9.8 miles on BLM-managed land rather than the entire project, but represents another material permitting step toward an unusually significant piece of regional infrastructure.",
+      "source": {
+        "label": "Bureau of Land Management",
+        "date": "2026-12-11"
+      },
+      "additionalSources": [
+        {
+          "label": "North Plains Connector, project overview"
+        }
+      ]
+    },
+    {
+      "id": "del-rio-cattle-crossing-reopening",
+      "topic": "land",
+      "geography": "Southern Great Plains",
+      "headline": "USDA plans to reopen Texas border crossing to Mexican cattle",
+      "body": "The Department of Agriculture announced December 11 that it intends to reopen the Del Rio, Texas, port of entry to Mexican cattle imports on January 25, subject to remaining inspection and operational requirements. It would become the fifth southern border crossing to resume cattle trade following restrictions imposed to prevent the spread of New World screwworm. USDA separately reported Wednesday that weekly imports of Mexican feeder cattle reached 18,666 head in early December, still less than half the volume typically recorded this time of year. Restoring additional imports could improve cattle availability for feedlots across Texas, Kansas and neighboring states, helping ease supply constraints in the beef production chain. Reopening remains contingent on animal health conditions.",
+      "source": {
+        "label": "USDA, Animal and Plant Health Inspection Service",
+        "date": "2026-12-11"
+      },
+      "additionalSources": [
+        {
+          "label": "USDA, Economic Research Service",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "dallas-fed-energy-outlook",
+      "topic": "energy",
+      "geography": "Texas & New Mexico",
+      "headline": "Oil producers grow cautious despite rising production",
+      "body": "The Dallas Federal Reserve's fourth-quarter energy survey, released Wednesday, revealed a marked deterioration in confidence among oil and gas producers. The regional business activity index fell from 38.8 in the third quarter to 20.1, while the outlook index for exploration and production companies dropped from 50.0 to 12.9. Both oil and natural gas production nevertheless expanded at a faster pace. Rising operating expenses and sustained pressure on oilfield service costs are complicating investment decisions, even as commodity prices support existing production. For the Permian Basin, the divergence between output and confidence suggests that higher oil prices may produce a more modest increase in drilling, employment and capital expenditure than the industry has historically experienced.",
+      "source": {
+        "label": "Federal Reserve Bank of Dallas, Fourth Quarter Energy Survey",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "id": "boeing-ups-freighter-order",
+      "topic": "growth",
+      "geography": "Washington",
+      "headline": "Boeing secures order for 20 widebody freighters",
+      "body": "UPS placed an order Thursday for 20 Boeing widebody cargo aircraft, comprising eight current-generation 777 freighters and 12 next-generation 777-8 freighters, with options for eight additional aircraft. The agreement takes cumulative orders for Boeing's new 777-8 freighter beyond 100. For Washington's aerospace industry, where Boeing assembles the 777 family at its Everett factory, the order provides additional long-term demand for aircraft production and the surrounding supplier network. UPS cited growing shipments from healthcare, technology, manufacturing and automotive customers as drivers of its investment. The first aircraft are expected to arrive in 2028, meaning the economic benefits will accrue gradually. Execution remains an important consideration given the broader 777X program's certification and production delays.",
+      "source": {
+        "label": "Boeing",
+        "date": "2026-12-17"
+      },
+      "additionalSources": [
+        {
+          "label": "UPS",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
